@@ -15,7 +15,7 @@ pstack skills use Cursor names. In Codex, read this file once per session before
 
 ## Plugin installation
 
-In Codex setup help, replace `/add-plugin pstack` and Cursor's Customize UI with this fork's local catalog flow. From an actual checkout of this fork containing `.agents/plugins/marketplace.json`, run `codex plugin marketplace add .`, then `codex plugin add pstack@plugins-fork`, and start a new Codex session. The installed `<pstack>` cache is not the catalog checkout. If its location is unknown, link the [fork installation instructions](https://github.com/y-writings/plugins-fork/blob/main/README.fork.md#インストール) and request the checkout location only when installation is part of the task. In help-only responses, present the commands without running installation. Use this local catalog flow rather than a public directory or skills CLI.
+In Codex setup help, replace `/add-plugin pstack` and Cursor's Customize UI with this fork's local catalog flow. From an actual checkout of this fork containing `.agents/plugins/marketplace.json`, run `codex plugin marketplace add .`, then `codex plugin add pstack@plugins-fork`, and start a new Codex session. The installed `<pstack>` cache is not the catalog checkout. If its location is unknown, link the [fork installation instructions](https://github.com/yororaji/plugins-fork/blob/main/README.fork.md#インストール) and request the checkout location only when installation is part of the task. In help-only responses, present the commands without running installation. Use this local catalog flow rather than a public directory or skills CLI.
 
 ## External skills
 

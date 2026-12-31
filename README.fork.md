@@ -1,6 +1,6 @@
 # fork 固有の変更
 
-このファイルには、`y-writings/plugins-fork` 固有の機能と利用方法を記載します。上流の説明は [README.md](./README.md) を参照してください。
+このファイルには、`yororaji/plugins-fork` 固有の機能と利用方法を記載します。上流の説明は [README.md](./README.md) を参照してください。
 
 ## 外部ディレクトリへの掲載方針
 
